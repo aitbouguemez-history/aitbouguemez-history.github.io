@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RK9KJZ2YC3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RK9KJZ2YC3');
+</script>
+<meta name="description" content="شارك موقع تاريخ أيت بوكماز واختبر معرفتك بالوادي السعيد — اختبار قصير من ستة أسئلة عن تاريخ أيت بوكماز.">
+<link rel="icon" type="image/png" sizes="480x480" href="/favicon.png">
+<title>الاختبار والمشاركة — تاريخ أيت بوكماز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf6ee; --card:#fffdf7; --ink:#3e362c; --muted:#8a7c68; --line:#e6ddc9;
+  --clay:#2e4d3a; --on-accent:#fdfaf2; --gold:#b3924f; --gold-bg:#f2ead4;
+  --olive:#5f7247; --olive-bg:#eaeedd; --good:#33603f; --good-bg:#e6edda;
+  --bad:#9c3d2e; --bad-bg:#f6e3dc;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#171410; --card:#211c15; --ink:#f0e9da; --muted:#a79a85; --line:#383126;
+    --clay:#9dbfa5; --on-accent:#1c2b20; --gold:#c9ab72; --gold-bg:#332b1c;
+    --olive:#b7cc8f; --olive-bg:#2e3623; --good:#9cc79b; --good-bg:#24331f;
+    --bad:#e0a193; --bad-bg:#3a241e;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.7}
+html[dir="ltr"] body{font-family:"Source Sans 3","IBM Plex Sans Arabic",system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:20px 18px 56px}
+.page-head{padding:22px 0 4px;text-align:center}
+.head-rule{display:flex;align-items:center;gap:14px;justify-content:center;margin-bottom:14px}
+.head-rule::before,.head-rule::after{content:"";height:1px;width:64px;background:var(--gold);opacity:.7}
+.head-rule span{color:var(--gold);font-size:1.05rem;letter-spacing:.35em;text-indent:.35em}
+.site-name{color:var(--muted);margin:0 0 4px}
+.site-foot{text-align:center;color:var(--muted);font-size:.92rem;margin-top:8px}
+.site-foot .back-link{display:inline-flex;align-items:center;gap:8px;color:var(--clay);font-weight:600;text-decoration:none;margin-bottom:6px}
+.site-foot p{margin:4px 0}
+.langs{display:flex;gap:8px;justify-content:center;margin:6px 0 26px}
+.langs button{min-height:40px;padding:6px 18px;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--clay);color:var(--on-accent);border-color:var(--clay)}
+h1{font-family:"Amiri",serif;font-size:2.1rem;line-height:1.35;text-align:center;margin:0 0 6px}
+html[dir="ltr"] h1{font-family:"Cormorant Garamond",serif;font-size:2.4rem}
+.sub{text-align:center;color:var(--muted);margin:0 0 30px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:24px 22px;margin-bottom:22px}
+h2{font-family:"Amiri",serif;font-size:1.55rem;margin:0 0 4px}
+html[dir="ltr"] h2{font-family:"Cormorant Garamond",serif;font-size:1.8rem}
+.lede{color:var(--muted);margin:0 0 18px}
+.share-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:430px){.share-grid{grid-template-columns:1fr}}
+.share-btn{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 16px;
+  border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);
+  font:inherit;font-weight:600;text-decoration:none;cursor:pointer;text-align:start;width:100%}
+.share-btn svg{flex:0 0 26px;width:26px;height:26px}
+.share-btn small{display:block;font-weight:400;color:var(--muted);font-size:.82rem;line-height:1.4}
+.copied{color:var(--good);font-weight:700}
+.progress{height:8px;border-radius:99px;background:var(--olive-bg);overflow:hidden;margin:14px 0 6px}
+.progress i{display:block;height:100%;width:0;background:var(--olive);border-radius:99px;transition:width .35s}
+.qcount{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.qtext{font-size:1.18rem;font-weight:700;margin:0 0 16px;line-height:1.6}
+.opts{display:grid;gap:10px}
+.opt{min-height:52px;padding:10px 16px;border:1.5px solid var(--line);border-radius:14px;
+  background:var(--bg);color:var(--ink);font:inherit;font-size:1.02rem;cursor:pointer;text-align:start}
+.opt:hover{border-color:var(--gold)}
+.opt.right{background:var(--good-bg);border-color:var(--good);font-weight:700}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.opt:disabled{cursor:default;opacity:.92}
+.explain{display:none;margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--gold-bg);line-height:1.75}
+.explain.show{display:block}
+.next{margin-top:18px;min-height:50px;padding:10px 30px;border:0;border-radius:999px;
+  background:var(--clay);color:var(--on-accent);font:inherit;font-weight:700;font-size:1.02rem;cursor:pointer}
+.result{text-align:center;padding:8px 0 2px}
+.score{font-family:"Amiri",serif;font-size:3.2rem;line-height:1.2;color:var(--clay);margin:6px 0}
+html[dir="ltr"] .score{font-family:"Cormorant Garamond",serif}
+.verdict{font-size:1.12rem;font-weight:600;margin:0 0 6px}
+.result p{color:var(--muted)}
+.result-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.btn-wa{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:10px 24px;border-radius:999px;
+  background:#1faa55;color:#fff;font-weight:700;text-decoration:none}
+.btn-wa svg{width:22px;height:22px}
+.btn-ghost{min-height:50px;padding:10px 24px;border-radius:999px;border:1.5px solid var(--line);
+  background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+footer{text-align:center;color:var(--muted);font-size:.92rem;margin-top:8px}
+footer a{color:var(--clay);font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="page-head">
+    <div class="head-rule" aria-hidden="true"><span>ⵣ</span></div>
+    <p class="site-name">موقع تاريخ أيت بوكماز — الوادي السعيد</p>
+  </header>
+  <nav class="langs" aria-label="Language">
+    <button type="button" data-lang="ar" aria-pressed="true">العربية</button>
+    <button type="button" data-lang="fr" aria-pressed="false">Français</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+  </nav>
+
+  <h1 id="t-title"></h1>
+  <p class="sub" id="t-sub"></p>
+
+  <section aria-labelledby="share-h">
+    <h2 id="share-h"></h2>
+    <p class="lede" id="share-lede"></p>
+    <div class="share-grid" id="share-grid"></div>
+  </section>
+
+  <section aria-labelledby="quiz-h">
+    <h2 id="quiz-h"></h2>
+    <p class="lede" id="quiz-lede"></p>
+    <div id="quiz-box">
+      <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+      <p class="qcount" id="qcount"></p>
+      <p class="qtext" id="qtext"></p>
+      <div class="opts" id="opts"></div>
+      <div class="explain" id="explain" role="status"></div>
+      <button type="button" class="next" id="next" hidden></button>
+    </div>
+    <div class="result" id="result" hidden>
+      <div class="score" id="score"></div>
+      <p class="verdict" id="verdict"></p>
+      <p id="result-note"></p>
+      <div class="result-actions">
+        <a class="btn-wa" id="share-score" target="_blank" rel="noopener"></a>
+        <button type="button" class="btn-ghost" id="restart"></button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <a class="back-link" href="https://aitbouguemez-history.github.io/">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M6 10.5V20h12v-9.5"/></svg>
+      <span id="back-text">العودة إلى الموقع الرئيسي</span>
+    </a>
+    <p>موقع تاريخ أيت بوكماز — إعداد بدر علالي</p>
+  </footer>
+</div>
+
+<script>
+var SITE = "https://aitbouguemez-history.github.io/";
+
+var ICONS = {
+  wa:'<svg viewBox="0 0 24 24" fill="#1faa55" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>',
+  fb:'<svg viewBox="0 0 24 24" fill="#1877f2" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20Z"/></svg>',
+  tg:'<svg viewBox="0 0 24 24" fill="#229ed9" aria-hidden="true"><path d="M21.9 4.4 19 19.1c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.6 13.2 3.1 11.8c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1 1.8Z"/></svg>',
+  link:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l2.8-2.8a5 5 0 0 0-7-7.1L11.4 5.6"/><path d="M14 10a5 5 0 0 0-7.1 0L4.1 12.8a5 5 0 0 0 7 7.1l1.5-1.5"/></svg>'
+};
+
+var T = {
+ar:{
+  dir:"rtl", title:"شارك الوادي… واختبر معرفتك به",
+  sub:"أزرار مشاركة لموقع «تاريخ أيت بوكماز» واختبار قصير من ستة أسئلة",
+  shareH:"شارك الموقع", shareLede:"عجبك تاريخ الوادي السعيد؟ صيفطو لصحابك بضغطة وحدة.",
+  shareText:"تاريخ أيت بوكماز — الوادي السعيد في الأطلس الكبير المركزي: ديناصورات عمرها 185 مليون سنة، مخزن سيدي موسى، وقمة مكون.",
+  channels:{wa:["واتساب","صيفطو لصحابك فـ واتساب"],fb:["فيسبوك","شاركو على صفحتك"],x:["إكس (تويتر)","انشرو فـ تغريدة"],tg:["تيليغرام","صيفطو فـ تيليغرام"],copy:["نسخ الرابط","انسخ رابط الموقع"],copied:"تنسخ ✓"},
+  quizH:"اختبار قصير: شحال كتعرف الوادي؟",
+  quizLede:"ستة أسئلة من تاريخ أيت بوكماز. جاوب، وغادي تعرف الجواب الصحيح وشرحو مباشرة.",
+  qOf:function(a,b){return "السؤال "+a+" من "+b;},
+  next:"السؤال التالي", finish:"شوف النتيجة",
+  scoreOf:function(s,n){return s+" / "+n;},
+  verdicts:["باقي الطريق طويلة… الوادي كيستناك تكتشفو.","بداية مزيانة! زيد قرا شوية على الوادي.","معرفة محترمة بالوادي السعيد.","ممتاز! نتا من أهل الوسط بصح."],
+  resultNote:"بغيتي تعرف كتر؟ القصة الكاملة فـ موقع تاريخ أيت بوكماز.",
+  shareScore:"شارك نتيجتك فـ واتساب", restart:"عاود الاختبار",
+  scoreText:function(s,n){return "جبت "+s+" من "+n+" فـ اختبار تاريخ أيت بوكماز! جرّب نتا حتى: "+SITE;},
+  back:"العودة إلى الموقع الرئيسي",
+  quiz:[
+    {q:"علاش كيتسمى أيت بوكماز «الوادي السعيد»؟",
+     o:["لأنه أقدم وادٍ في المغرب","لقب حديث من الزوار المعجبين بضيافة الأهالي وخصوبة الوادي","لأنه كان عاصمة مملكة قديمة"],a:1,
+     e:"اللقب حديث نسبياً، وتفسيره المتداول أنه من وضع الزوار الأجانب المعجبين بضيافة الأهالي وبهجة الأفراح والحصاد وخصوبة الوادي — ولا دليل على أنه قديم أو رسمي."},
+    {q:"شحال عمر آثار أقدام الديناصورات فـ إباقليون؟",
+     o:["نحو 10 آلاف سنة","نحو مليون سنة","نحو 183–185 مليون سنة"],a:2,
+     e:"في دوار إباقليون آثار أقدام ديناصورات تعود إلى نحو 183–185 مليون سنة، وهي آثار جيولوجية لا تدل على استيطان بشري."},
+    {q:"شنو كيعني اسم «آيت بوكماز»؟",
+     o:["أهل الوسط","أهل الجبل العالي","أهل الماء"],a:0,
+     e:"يعني، في التفسير الأكثر تداولاً، «أهل الوسط» أو «أهل المركز»، من «أمّاس» أي الوسط، لأن الوادي يقع في قلب الأطلس الكبير المركزي."},
+    {q:"شنو هو المركز الإداري ديال الوادي؟",
+     o:["أزيلال","تبانت","تيميت"],a:1,
+     e:"المركز الإداري هو تبانت، والوادي يقع على السفح الشمالي للأطلس الكبير المركزي على ارتفاع بين 1800 و2000 متر، ويمتد نحو 25 كيلومتراً."},
+    {q:"شحال علو قمة مكون اللي كتظلّل الوادي من الجنوب؟",
+     o:["3068 متراً","4068 متراً","5068 متراً"],a:1,
+     e:"قمة مكون تبلغ 4068 متراً، وتظلّل الوادي من الجنوب."},
+    {q:"إمتى وصلات الطريق المعبدة إلى الوادي؟",
+     o:["سنة 1975","سنة 2002","سنة 2015"],a:1,
+     e:"بدأ قدوم السياح، خاصة الأجانب، في السبعينيات، ووصلت الطريق المعبدة إلى الوادي سنة 2002. أما 2015 فهي سنة صار فيها جيوبارك مكون جيوباركاً عالمياً لليونسكو."}
+  ]
+},
+fr:{
+  dir:"ltr", title:"Partagez la vallée… et testez vos connaissances",
+  sub:"Boutons de partage du site « Histoire des Aït Bouguemez » et quiz de six questions",
+  shareH:"Partager le site", shareLede:"L'histoire de la Vallée heureuse vous plaît ? Envoyez-la à vos amis en un clic.",
+  shareText:"Histoire des Aït Bouguemez — la Vallée heureuse du Haut Atlas central : des dinosaures vieux de 185 millions d'années, le grenier Sidi Moussa et le sommet du M'Goun.",
+  channels:{wa:["WhatsApp","Envoyer à vos amis"],fb:["Facebook","Partager sur votre page"],x:["X (Twitter)","Publier un post"],tg:["Telegram","Envoyer sur Telegram"],copy:["Copier le lien","Copier l'adresse du site"],copied:"Copié ✓"},
+  quizH:"Quiz : connaissez-vous la vallée ?",
+  quizLede:"Six questions sur l'histoire des Aït Bouguemez. Répondez, la bonne réponse et son explication s'affichent aussitôt.",
+  qOf:function(a,b){return "Question "+a+" sur "+b;},
+  next:"Question suivante", finish:"Voir le résultat",
+  scoreOf:function(s,n){return s+" / "+n;},
+  verdicts:["Le chemin est encore long… la vallée vous attend.","Bon début ! Lisez encore un peu sur la vallée.","Belle connaissance de la Vallée heureuse.","Excellent ! Vous êtes un vrai « gens du centre »."],
+  resultNote:"Envie d'en savoir plus ? L'histoire complète est sur le site des Aït Bouguemez.",
+  shareScore:"Partager mon score sur WhatsApp", restart:"Refaire le quiz",
+  scoreText:function(s,n){return "J'ai eu "+s+" sur "+n+" au quiz sur l'histoire des Aït Bouguemez ! À vous d'essayer : "+SITE;},
+  back:"Retour au site principal",
+  quiz:[
+    {q:"Pourquoi appelle-t-on les Aït Bouguemez la « Vallée heureuse » ?",
+     o:["C'est la plus ancienne vallée du Maroc","Un surnom récent, donné par des visiteurs séduits par l'hospitalité et la fertilité de la vallée","C'était la capitale d'un ancien royaume"],a:1,
+     e:"Le surnom est relativement récent : il viendrait de visiteurs étrangers séduits par l'hospitalité des habitants, la joie des fêtes et des moissons et la fertilité de la vallée. Rien ne prouve qu'il soit ancien ou officiel."},
+    {q:"Quel âge ont les empreintes de dinosaures d'Ibaqalliwn ?",
+     o:["Environ 10 000 ans","Environ un million d'années","Environ 183 à 185 millions d'années"],a:2,
+     e:"Au douar d'Ibaqalliwn, des empreintes de dinosaures datent d'environ 183 à 185 millions d'années ; ce sont des traces géologiques, sans lien avec un peuplement humain."},
+    {q:"Que signifie le nom « Aït Bouguemez » ?",
+     o:["Les gens du centre","Les gens de la haute montagne","Les gens de l'eau"],a:0,
+     e:"Selon l'explication la plus répandue, « les gens du centre », d'« ammas », le centre, car la vallée se trouve au cœur du Haut Atlas central."},
+    {q:"Quel est le centre administratif de la vallée ?",
+     o:["Azilal","Tabant","Timit"],a:1,
+     e:"Le centre administratif est Tabant. La vallée, sur le versant nord du Haut Atlas central, s'étend sur environ 25 km, entre 1 800 et 2 000 m d'altitude."},
+    {q:"Quelle est l'altitude du M'Goun, qui domine la vallée au sud ?",
+     o:["3 068 mètres","4 068 mètres","5 068 mètres"],a:1,
+     e:"Le sommet du M'Goun culmine à 4 068 mètres et domine la vallée au sud."},
+    {q:"Quand la route goudronnée est-elle arrivée dans la vallée ?",
+     o:["En 1975","En 2002","En 2015"],a:1,
+     e:"Les touristes, surtout étrangers, ont commencé à venir dans les années 1970, et la route goudronnée est arrivée en 2002. 2015 est l'année où le géoparc du M'Goun est devenu géoparc mondial de l'UNESCO."}
+  ]
+},
+en:{
+  dir:"ltr", title:"Share the valley… and test what you know",
+  sub:"Share buttons for the “History of Aït Bouguemez” website and a six-question quiz",
+  shareH:"Share the website", shareLede:"Enjoyed the story of the Happy Valley? Send it to your friends in one tap.",
+  shareText:"History of Aït Bouguemez — the Happy Valley of the Central High Atlas: 185-million-year-old dinosaurs, the Sidi Moussa granary, and Mount M'Goun.",
+  channels:{wa:["WhatsApp","Send it to your friends"],fb:["Facebook","Share on your page"],x:["X (Twitter)","Post it"],tg:["Telegram","Send on Telegram"],copy:["Copy link","Copy the website address"],copied:"Copied ✓"},
+  quizH:"Short quiz: how well do you know the valley?",
+  quizLede:"Six questions from the history of Aït Bouguemez. Answer and see the correct answer with its explanation right away.",
+  qOf:function(a,b){return "Question "+a+" of "+b;},
+  next:"Next question", finish:"See my result",
+  scoreOf:function(s,n){return s+" / "+n;},
+  verdicts:["Still a long road ahead… the valley is waiting for you.","A good start! Read a little more about the valley.","Solid knowledge of the Happy Valley.","Excellent! You truly are one of the “people of the centre”."],
+  resultNote:"Want to know more? The full story is on the History of Aït Bouguemez website.",
+  shareScore:"Share my score on WhatsApp", restart:"Retake the quiz",
+  scoreText:function(s,n){return "I scored "+s+" out of "+n+" on the History of Aït Bouguemez quiz! Try it yourself: "+SITE;},
+  back:"Back to the main website",
+  quiz:[
+    {q:"Why is Aït Bouguemez called the “Happy Valley”?",
+     o:["It is the oldest valley in Morocco","A recent nickname from visitors charmed by its hospitality and fertility","It was the capital of an ancient kingdom"],a:1,
+     e:"The nickname is relatively recent: it is said to come from foreign visitors charmed by the people's hospitality, the joy of festivals and harvests, and the valley's fertility. There is no evidence it is old or official."},
+    {q:"How old are the dinosaur footprints at Ibaqalliwn?",
+     o:["About 10,000 years","About one million years","About 183–185 million years"],a:2,
+     e:"At the douar of Ibaqalliwn, dinosaur footprints date back about 183–185 million years; they are geological traces, not signs of human settlement."},
+    {q:"What does the name “Aït Bouguemez” mean?",
+     o:["The people of the centre","The people of the high mountain","The people of the water"],a:0,
+     e:"In the most common explanation, “the people of the centre”, from “ammas” (centre), because the valley lies in the heart of the Central High Atlas."},
+    {q:"What is the valley's administrative centre?",
+     o:["Azilal","Tabant","Timit"],a:1,
+     e:"The administrative centre is Tabant. The valley lies on the northern slope of the Central High Atlas, between 1,800 and 2,000 metres up, and stretches about 25 kilometres."},
+    {q:"How high is Mount M'Goun, which overlooks the valley from the south?",
+     o:["3,068 metres","4,068 metres","5,068 metres"],a:1,
+     e:"Mount M'Goun rises to 4,068 metres and overlooks the valley from the south."},
+    {q:"When did the paved road reach the valley?",
+     o:["In 1975","In 2002","In 2015"],a:1,
+     e:"Tourists, especially foreigners, began arriving in the 1970s, and the paved road reached the valley in 2002. 2015 is when the M'Goun Geopark became a UNESCO Global Geopark."}
+  ]
+}
+};
+
+var lang = "ar", qi = 0, score = 0, answered = false;
+function $(id){return document.getElementById(id);}
+
+function renderShare(){
+  var t = T[lang], txt = encodeURIComponent(t.shareText), url = encodeURIComponent(SITE);
+  var links = [
+    ["wa","https://wa.me/?text="+txt+"%0A"+url],
+    ["fb","https://www.facebook.com/sharer/sharer.php?u="+url],
+    ["x","https://twitter.com/intent/tweet?text="+txt+"&url="+url],
+    ["tg","https://t.me/share/url?url="+url+"&text="+txt]
+  ];
+  var html = "";
+  links.forEach(function(l){
+    html += '<a class="share-btn" href="'+l[1]+'" target="_blank" rel="noopener">'+ICONS[l[0]]+
+      '<span>'+t.channels[l[0]][0]+'<small>'+t.channels[l[0]][1]+'</small></span></a>';
+  });
+  html += '<button type="button" class="share-btn" id="copy-btn">'+ICONS.link+
+    '<span id="copy-label">'+t.channels.copy[0]+'<small>'+t.channels.copy[1]+'</small></span></button>';
+  $("share-grid").innerHTML = html;
+  $("copy-btn").addEventListener("click", function(){
+    var done = function(){
+      $("copy-label").innerHTML = '<span class="copied">'+t.channels.copied+'</span><small>'+SITE+'</small>';
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(SITE).then(done, done);
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = SITE; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); }catch(e){}
+      document.body.removeChild(ta); done();
+    }
+  });
+}
+
+function renderQuestion(){
+  var t = T[lang], item = t.quiz[qi];
+  answered = false;
+  $("bar").style.width = (qi / t.quiz.length * 100) + "%";
+  $("qcount").textContent = t.qOf(qi+1, t.quiz.length);
+  $("qtext").textContent = item.q;
+  $("explain").className = "explain"; $("explain").textContent = "";
+  $("next").hidden = true;
+  var box = $("opts"); box.innerHTML = "";
+  item.o.forEach(function(opt, i){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "opt"; b.textContent = opt;
+    b.addEventListener("click", function(){ answer(i, b); });
+    box.appendChild(b);
+  });
+}
+
+function answer(i, btn){
+  if (answered) return;
+  answered = true;
+  var t = T[lang], item = t.quiz[qi];
+  var btns = $("opts").children;
+  for (var k=0;k<btns.length;k++){
+    btns[k].disabled = true;
+    if (k === item.a) btns[k].classList.add("right");
+  }
+  if (i === item.a){ score++; } else { btn.classList.add("wrong"); }
+  $("explain").textContent = item.e;
+  $("explain").className = "explain show";
+  $("bar").style.width = ((qi+1) / t.quiz.length * 100) + "%";
+  var nx = $("next");
+  nx.textContent = (qi === t.quiz.length-1) ? t.finish : t.next;
+  nx.hidden = false;
+}
+
+function showResult(){
+  var t = T[lang], n = t.quiz.length;
+  $("quiz-box").hidden = true;
+  $("result").hidden = false;
+  $("score").textContent = t.scoreOf(score, n);
+  var v = score <= 1 ? 0 : score <= 3 ? 1 : score <= 5 ? 2 : 3;
+  $("verdict").textContent = t.verdicts[v];
+  $("result-note").textContent = t.resultNote;
+  var wa = $("share-score");
+  wa.innerHTML = ICONS.wa.replace('fill="#1faa55"','fill="#fff"') + "<span>"+t.shareScore+"</span>";
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(t.scoreText(score, n));
+  $("restart").textContent = t.restart;
+}
+
+function setLang(l){
+  lang = l;
+  var t = T[l];
+  document.documentElement.lang = l;
+  document.documentElement.dir = t.dir;
+  document.title = t.title;
+  var btns = document.querySelectorAll(".langs button");
+  btns.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.lang===l ? "true":"false"); });
+  $("t-title").textContent = t.title;
+  $("t-sub").textContent = t.sub;
+  $("share-h").textContent = t.shareH;
+  $("share-lede").textContent = t.shareLede;
+  $("quiz-h").textContent = t.quizH;
+  $("quiz-lede").textContent = t.quizLede;
+  $("back-text").textContent = t.back;
+  renderShare();
+  qi = 0; score = 0;
+  $("result").hidden = true;
+  $("quiz-box").hidden = false;
+  renderQuestion();
+}
+
+document.querySelectorAll(".langs button").forEach(function(b){
+  b.addEventListener("click", function(){ setLang(b.dataset.lang); });
+});
+$("next").addEventListener("click", function(){
+  qi++;
+  if (qi >= T[lang].quiz.length){ showResult(); } else { renderQuestion(); }
+});
+$("restart").addEventListener("click", function(){
+  qi = 0; score = 0;
+  $("result").hidden = true;
+  $("quiz-box").hidden = false;
+  renderQuestion();
+});
+
+setLang("ar");
+</script>
+</body>
+</html>
